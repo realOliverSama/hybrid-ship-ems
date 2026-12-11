@@ -233,3 +233,10 @@ model/simulink_modelE_(Phase4_Physics)/datasets_v3/formal/*
 .venv_tf/
 model/simulink_modelE_(Phase4_Physics)/artifacts/
 model/simulink_modelE_(Phase4_Physics)/experiments/
+
+# ==========================================================
+# 软著申报上位机演示工作区（2026-12-11 用户批准：源码/示例入库，运行输出不入库；
+# slprj/ 与 *.slxc 已由前文全局规则排除）
+# ==========================================================
+softreg/out/
+

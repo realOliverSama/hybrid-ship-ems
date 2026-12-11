@@ -1,0 +1,40 @@
+{
+  "anchors_t0_s": [
+    300.0,
+    2840.0,
+    4310.0
+  ],
+  "artifact_sha256": "ff3f7967fb4f6835bd94fb9f16691ea773fe29861cbed943cc442a2b02549cfb",
+  "e300_abs_err_kWh_per_anchor": [
+    4369.111771583557,
+    9694.81376838684,
+    3154.4102811813354
+  ],
+  "horizon": "30 × 10 s",
+  "model_file": "model/simulink_modelE_(Phase4_Physics)/experiments/predictor_v3/confirm/reatt/reatt_s0.keras",
+  "model_role": "确认阶段 REATT seed-0（winner 架构；canonical delivery seed index=0，FINAL_WINNER_EVIDENCE_PACKAGE.json）",
+  "model_sha256": "d8da6af4667875c45de7de90383d2b6b750420f5af62c7dcdcb1e5997897f894",
+  "n_windows_total_val": 36160,
+  "norm_ext_artifact": "model/simulink_modelE_(Phase4_Physics)/config/predictor_v3/predictor_norm_ext_v1.json",
+  "norm_ext_sha256": "a1cace1fb6f6eda58ad3be76723663c6a196b98bbc4c2c34c7b537dc4c2fe92c",
+  "note": "预测输入仅含决策时刻可得的历史观测与计划/预报信息；真值仅用于事后对照作图。",
+  "outputs": {
+    "csv": "reatt_pred_FLTA_S5_D04001_M1.csv",
+    "png": "reatt_pred_FLTA_S5_D04001_M1.png"
+  },
+  "q50_mae_kW_per_anchor": [
+    8.073684692382812,
+    4.5621281941731775,
+    3.125107828776042
+  ],
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "schema": "softreg_reatt_traj_demo_v1",
+  "split": "iid/val（冻结划分，预测模型未在其上训练）",
+  "tf_version": "2.19.1",
+  "voyage_id": "FLTA_S5_D04001_M1",
+  "windows_npz": "model/simulink_modelE_(Phase4_Physics)/datasets_v3/formal/windows_v3_formal.npz"
+}

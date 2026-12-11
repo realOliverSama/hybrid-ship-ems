@@ -16,7 +16,7 @@
    # 按该仓库 README 将 skill 安装到本目录
    ```
 2. 在该目录打开新的 agent 会话，首条 prompt 发送：
-   > 请阅读 `/Users/oliverlyu/Projects/hybrid-ship-ems/docs/thesis_writing_kickoff.md`，
+   > 请阅读 `/Users/oliverlyu/Projects/hybrid-ship-ems/docs/thesis/thesis_writing_kickoff.md`，
    > 按该文件第 5 节的指令启动论文写作工作流。
 3. brainstorm 问答中，本文第 1 节已预答大部分问题，agent 只需补问学校模板信息。
 

@@ -123,6 +123,7 @@ C2 臂推理经板后端复跑（预测器在环 soft-HIL）。本工作区新�
 | `scripts/20S_build_plantstepE_stream.m` | ★ **S4-P3 B2 流驱动植物变体构建**（Path S″，冻结件裁决）：PlantStepE → SaveAs 变体；根 Inport×4 顺序冻结（P_gen_ref_kW/P_prop_realized_kW/P_hotel_kW/v_ship_mps_replay）；R1-R10 改接（04 双输入回放注入、v_ship/x_ship/v_cmd/P_prop 遥测改源、DT 积分器 Ts=0.01→x_ship→11 语义保持；2026-10-15 起改接=拆除喂入 From 块换回放源直连）；主模型+PlantStepE 双哈希零改动门禁 + 审计 JSON |
 | `scripts/23S_codegen_plantstepE_stream.m` | ★ **S4-P3 B2 流变体 codegen**（单次构建 4 航次共用，GRT 同 23E 口径，hostRoot 相对推导）→ `EMS04_CHIL_FULLCTRL/Host/plantstep_e_stream/codegen/` + manifest |
 | `model/HybridShip_ModelE_PlantStepE_Stream.slx` | 20S 产物（S4-P3 流回放驱动变体；需求侧=stream bin 处方量，能量域 ModelE 物理闭环保留） |
+| `model/HybridShip_ModelE_thesis_layout.slx` | **论文插图排版快照（非正式模型）**：主模型副本仅做 GUI 排版用于导出论文结构图；无 builder、不参与仿真/Gate/流水线；2026-12-11 按用户裁决入库存档 |
 | `results/s4/plantstepE/stream_wiring_audit.json` | 20Sa 审计（168 根级边 + 重点子系统内部结构 + 专项判定） |
 | `results/s4/plantstepE/stream_build_audit.json` | 20S 审计（三模型哈希零改动、R1-R10 改接清单、根面 In=4 顺序冻结、编译、登记偏差：v_ship_mps_replay 命名/08 回授不作用于处方量/accel 装饰源） |
 

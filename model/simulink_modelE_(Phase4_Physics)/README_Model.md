@@ -19,6 +19,9 @@
     v_ship/x_ship/v_cmd 遥测）由 formal stream bin 回放处方，能量域
     （06/07/08/09/10/13/14/15/16）ModelE 物理闭环保留；03↔02 需求分支保留为装饰
     支路（登记偏差）；臂差异不进植物、只经每航次 kf 表进 REATT）。
+  - `model/HybridShip_ModelE_thesis_layout.slx`（**论文插图排版快照，非正式模型**：2026-10-28
+    自主模型复制后仅做 GUI 排版以导出论文结构图；无 builder、不参与任何仿真/Gate/流水线，
+    2026-12-11 按用户裁决入库存档。正式模型与一切数值结论以 `HybridShip_ModelE.slx` 为准）。
 - 500 t representative hull 口径（K_R=890、几何 53.45/7.13/2.188/C_B=0.60；`target_vessel_confirmed=false`）；
   **与 Model D 绝对量不可比是设计意图**。
 

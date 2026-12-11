@@ -1,6 +1,6 @@
 #!/bin/bash
 # T-432 Stage B IID progress monitor (macOS) — mirrors the Windows driver console UI
-REPO_ROOT="$(cd "$(dirname "$0")" && pwd)"
+REPO_ROOT="$(cd "$(dirname "$0")/../.." && pwd)"   # 脚本位于 tools/t432/（2026-12-11 自仓库根迁入）
 BASE="$REPO_ROOT/model/simulink_modelE_(Phase4_Physics)"
 FORMAL="$BASE/results/dataset_v3/formal"
 L1="$FORMAL/pass1_stage_b_iid.log"
