@@ -1,0 +1,41 @@
+parameter,value,unit,source,confidence,used_by,needs_confirmation
+Model_SystemScope,twin_string_equivalent,-,Model 配置(INHERITED),high,全部,false
+Hull_Lpp_m,53.45,m,DERIVED: Rhine86[2]相似缩尺 λ=0.6250,medium,03_Hull/浅水,true
+Hull_B_m,7.13,m,DERIVED: 同上,medium,浅水/阻力,true
+Hull_T_m,2.188,m,DERIVED: 同上,medium,UKC/H/T,true
+Hull_Sw_m2,554.2,m^2,DERIVED: 缩尺换算,medium,浅水 C_F*,true
+Hull_CB,0.6,-,LITERATURE_NOMINAL: 公务船上界[CB-1/2],medium,w 回归/Δk,true
+Ship_Mass,500000,kg,DERIVED: 500t 工作假定(Q3 裁决),medium,03_Hull,true
+Hull_K_R,890,N/(m/s)^2,DERIVED: 线性Δ缩放(Q4 裁决),medium,03_Hull,true
+Wake_w_deep,0.1,-,LITERATURE_NOMINAL: Molland 回归(OQ-4),medium,03_Propeller,false
+Hull_k_form,0.2,-,LITERATURE_RANGE 1.15~1.30 取中,medium,浅水 Δr,false
+Shallow_c1,1.168,-,LITERATURE_NOMINAL: Zhang[1]/Zeng[3],medium,浅水 C_F*,false
+Shallow_deltak_coef,0.644,-,LITERATURE_NOMINAL: Millward[4],medium,浅水 Δk,false
+Elec_Eff,0.92,-,LITERATURE_NOMINAL: η_inv×η_mot×η_shaft[5],high,03_Propulsion,false
+Gear_Eff,0.96,-,INHERITED_LEGACY(D-1 保持),medium,03_转矩链,true
+K_Fw,128.106967070834,N/(rad/s)^2,DERIVED: w=0.10 重标定(D-8),medium,03_Propeller,false
+K_Fv,1099.02158511796,N/(m/s)^2,DERIVED: 同上,medium,03_Propeller,false
+K_Qw,37.4103363445928,Nm/(rad/s)^2,DERIVED: 同上,medium,03_Propeller,false
+K_Qv,160.470457186364,Nm/(m/s),DERIVED: 同上,medium,03_Propeller,false
+DG_P_rated_kW,500,kW,VENDOR: WH17ME[16],high,06_Genset_System,false
+DG_P_min_kW,125,kW,LITERATURE_NOMINAL: 25%[6],medium,06 状态机/SOP,true
+DG_P_opt_kW,375,kW,LITERATURE_NOMINAL: 75%[6],medium,06,true
+DG_ramp_kW_per_s,20,kW/s/unit,engineering-calibrated[9],low,06,true
+DG_tau_s,5,s,engineering-calibrated,low,06,true
+DG_t_starting_s,25,s,LITERATURE_NOMINAL: Perabo[7],medium,06 状态机,false
+DG_t_sync_s,5,s,LITERATURE_NOMINAL: Jeon[8],medium,06 状态机,false
+DG_t_cooldown_s,30,s,surrogate（怠速油耗未计）,low,06 状态机,true
+DG_C_start_kg,0.6,kg/start,DERIVED: 125kW×0.6×30/3600,medium,10_Fuel,true
+DG_BSFC_gkWh,[600 547 447 427 453],g/kWh,LITERATURE_NOMINAL/DERIVED: [11]形状×[16]锚定,medium,10_Fuel PCHIP,true
+Bat_Q_nom_Ah,1860,Ah,DERIVED: 930Ah×2 pack 等效,medium,14_Battery,true
+Bat_eta_coul,0.98,-,LITERATURE_NOMINAL: [14],medium,14 SOC 积分,false
+Bat_OCV_LUT_V,[1x9 double],V,DERIVED: K2 LFP26650P[13] 缩放,medium,14 ECM,false
+Bat_R0_LUT_ohm,[1x9 double],Ohm,DERIVED: HPPC[12] pack 缩放,medium,14 ECM,true
+Bat_R1_LUT_ohm,[1x9 double],Ohm,DERIVED: 同上,medium,14 ECM,true
+Bat_C1_LUT_F,[1x9 double],F,DERIVED: 同上,medium,14 ECM,true
+Bat_I_limit_surrogate_A,1823,A,DERIVED: 1050kW/576V(非 BMS 实测),medium,SOP,true
+Bat_P_conv_bus_max_kW,1050,kW,DRAWING: DC/DC 750V×700A×2,high,SOP,false
+ASSUMED_Gen_MinStablePower,125,kW,LITERATURE_NOMINAL: 25%(A2 裁决),medium,06,true
+ASSUMED_Bat_Eff_Discharge,0.95,-,INHERITED_LEGACY(Plant 侧停用,Q5),low,ECMS k_eq,true
+ASSUMED_Bat_Eff_Charge,0.95,-,INHERITED_LEGACY(Plant 侧停用,Q5),low,ECMS k_eq,true
+WaterDepth_default_m,20,m,Model E 工况默认(深水渐近),high,01_Scenario,false

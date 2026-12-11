@@ -10,6 +10,8 @@
 # ==========================================================
 
 **/slprj/
+# 改名后的 slprj 缓存（如 slprj_v1_stale/）仍是生成缓存，同样永不入库
+**/slprj*/
 **/sccprj/
 **/*.slxc
 **/*.asv
@@ -51,6 +53,10 @@
 # 质量门运行时裁决（每次运行重新生成；基线 config/gate_baseline_smoke.json 入库）
 model/simulink/results/gate_result.json
 firmware/gate/fw_gate_result.json
+
+# EMS01 CHIL 会话生成输出（2026-09-15 用户裁决：KEEP LOCAL + 仅此精确路径；
+# 禁止泛化为 **/fault_out/，以免遮蔽未来其他位置的故障注入科学证据）
+/firmware/stm32n6/04_SourceCode/SoftwarePackage/EMS_Projects/EMS01_CHIL_ECMS/Host/fault_out/
 
 # ==========================================================
 # Temporary files
@@ -201,3 +207,36 @@ model/simulink_modelD/results/ecms_phase2/plots/
 
 # Phase 2.5 门控集成中间产物（63 生成，可随时重建；gate_result_v2.json 等结论产物已入库）
 model/simulink_modelD_(EMS_NN_AECMS)/config/ecms_nn_weights_v2.mat
+
+# ==========================================================
+# Phase 4-D Dataset v3（2026-09-05，DGN-01：pilot 大数据本地不入库）
+# 2026-09-12 修订（用户指令）：Stage B formal 正式数据入库——T-432 原始
+# 数据（formal/{iid,ood} 的 .mat 与冻结分配计划）+ T-020 freeze 产物
+# （windows_v3_formal.npz）。mission_v3 pilot 大数据与 SUPERSEDED 隔离区
+# 维持本地不入库。
+# ==========================================================
+model/simulink_modelE_(Phase4_Physics)/datasets_v3/*
+!model/simulink_modelE_(Phase4_Physics)/datasets_v3/README.md
+!model/simulink_modelE_(Phase4_Physics)/datasets_v3/formal
+model/simulink_modelE_(Phase4_Physics)/datasets_v3/formal/*
+!model/simulink_modelE_(Phase4_Physics)/datasets_v3/formal/iid/
+!model/simulink_modelE_(Phase4_Physics)/datasets_v3/formal/ood/
+!model/simulink_modelE_(Phase4_Physics)/datasets_v3/formal/*.json
+
+# ==========================================================
+# Phase 4-E predictor-v3（2026-09-13，Design Gate R1 授权，T-001 登记）
+# E-owned 本地产物命名空间不入库：E 派生数据/训练中间产物本地留存，
+# 机器可读证据精选入 results/predictor_v3/（入库）。
+# Phase 4-F T-445（2026-09-15）：artifacts/t445/ checkpoint 同此父规则不入库；
+# 机器可读证据精选入 results/t445_oracle_gate/（入库）。
+# ==========================================================
+.venv_tf/
+model/simulink_modelE_(Phase4_Physics)/artifacts/
+model/simulink_modelE_(Phase4_Physics)/experiments/
+
+# ==========================================================
+# 软著申报上位机演示工作区（2026-12-11 用户批准：源码/示例入库，运行输出不入库；
+# slprj/ 与 *.slxc 已由前文全局规则排除）
+# ==========================================================
+softreg/out/
+

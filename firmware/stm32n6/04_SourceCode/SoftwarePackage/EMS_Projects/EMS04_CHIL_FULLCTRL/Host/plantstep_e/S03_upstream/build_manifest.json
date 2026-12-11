@@ -1,0 +1,87 @@
+{
+  "schema": "s4_plantstepE_codegen_manifest_v1",
+  "created_utc": "2026-10-15T13:49:46Z",
+  "matlab": "26.1.0.3346908 (R2026a) Update 5",
+  "scenario": "S03_upstream",
+  "model": "HybridShip_ModelE_PlantStepE",
+  "model_sha256": "dec6f288b83d6137008ba6b6a6f2d4a88d08e3a5f6db798d184023a7c8829404",
+  "main_model_sha256": "9fdd00bd25ab53b9a0ff6c136b5a5b65b5bb4c3af506b28fed993ba106721cd4",
+  "tlc": "grt.tlc",
+  "used_grt_fallback": true,
+  "cfg_applied": [
+    [
+      "GenCodeOnly",
+      "DefaultParameterBehavior",
+      "SupportNonFinite",
+      "MatFileLogging",
+      "GenerateReport",
+      "SolverMode"
+    ]
+  ],
+  "cfg_failed": [
+    [
+      "ExternalMode"
+    ]
+  ],
+  "prior_rtw_existed": true,
+  "rtw_dir": "Host/plantstep_e/S03_upstream/HybridShip_ModelE_PlantStepE_grt_rtw",
+  "files": [
+    {
+      "name": "HybridShip_ModelE_PlantStepE.c",
+      "sha256": "84671ec78554569ffd9596136365e42ab49247ab04da2a22fce2ebff3a4a56a2"
+    },
+    {
+      "name": "HybridShip_ModelE_PlantStepE_data.c",
+      "sha256": "65c35453beefc54428e4e56a96fdb54aeeece4c94f9f305fd5e1185f918ce8b5"
+    },
+    {
+      "name": "rtGetInf.c",
+      "sha256": "6fbd29bf860f1b0b89cc42db2eb1c34dac884d3fd3cc5cbf799f51f77f4b0bb3"
+    },
+    {
+      "name": "rtGetNaN.c",
+      "sha256": "3abc094d208e2e31202fb0068a67de131de62a228299577eed0650fbb35eeb2c"
+    },
+    {
+      "name": "rt_nonfinite.c",
+      "sha256": "55941a5d4658b63560b68b5a3850d58664e1faf20bbd0e806a9b41854cdc6bd7"
+    },
+    {
+      "name": "HybridShip_ModelE_PlantStepE.h",
+      "sha256": "3d845595adde067be0296b4b7ae9eee368f3d30c09237c7a0f7911030afedf64"
+    },
+    {
+      "name": "HybridShip_ModelE_PlantStepE_private.h",
+      "sha256": "63f482d8a33e4fa25404268d4f5ebd5181b78138f78f4ba1e8e5978596727912"
+    },
+    {
+      "name": "HybridShip_ModelE_PlantStepE_types.h",
+      "sha256": "5083da47aa5513b6699a096536b2ecc82ede8b6e39bcb53d308c3389c324e91b"
+    },
+    {
+      "name": "multiword_types.h",
+      "sha256": "cdfab62ecf7875b72d1cf37d58ab7a388b83f7313f367a8c7b6ff605e42c8f04"
+    },
+    {
+      "name": "rtGetInf.h",
+      "sha256": "6e5101305b14221cd59b2409059be0c42847254a49d3767640fdd703aef66f66"
+    },
+    {
+      "name": "rtGetNaN.h",
+      "sha256": "05c996f393ab70f1d4fc8d2e087b83f5cc00522dffe8be37ef22533b9da7ec68"
+    },
+    {
+      "name": "rt_nonfinite.h",
+      "sha256": "ffbdf0a72f32fcdd3bc946b65589aa09ef3eee9c958900e12aba256290b9417a"
+    },
+    {
+      "name": "rtmodel.h",
+      "sha256": "b273a87a42528598c0ea3673be293d4be2ad26cc8b836b086f413fd3a28072f9"
+    },
+    {
+      "name": "rtwtypes.h",
+      "sha256": "562d4bdf961e73acbb831cf6cf9d2f6ca2feceda655f9e6efcc0b6f9ec0294c9"
+    }
+  ],
+  "note": "dylib 由 Host/tools/build_plantstep_e.sh 编译（plantstep_e_shim.c + 生成码）；本脚本不编译。"
+}
